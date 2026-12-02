@@ -24,9 +24,9 @@ Beton jsem míchal vždy do dvou černých kýblů. Je to lepší než míchat v
 - Na konci lze obsah kýblů slít dohromady a znovu promíchat (volitelné)
 
 **Poznámky:**
-- 1 desetilitrový kanystr vody by měl stačit asi tak na dva pytle cementu.
-- 1 pytel cementu by měl stačit na 4 kola míchání (8 půlkýblů = 4 kýble)
+- 1 desetilitrový kanystr vody vyjde zhruba na 1 pytel cementu. (neověřeno)
+- 1 pytel cementu vyjde zhruba na 4 kola míchání (8 půlkýblů) (neověřeno)
 - Superplastifikátor se dávkuje dle návodu na obalu. Spotřeba je relativné nízká.
-- Zimní přísada se dávkuje v poměru 1:10 s vodou
+- Zimní přísada se dávkuje v poměru 1:10 s vodou.
 - Místo zimní přísady lze použít isopropylalkohol v poměru 1:10 s vodou
 

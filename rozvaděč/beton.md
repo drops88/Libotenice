@@ -10,8 +10,7 @@ Beton jsem míchal vždy do dvou černých kýblů. Je to lepší než míchat v
 - odměrka na vodu a přísady
 - dva černé kýble
 - dva malé kyblíky od Ditmelu 7kg
-- paleta pro uložení cementu
-- plachta pro zakrytí cementu
+- paleta + plachta pro uložení cementu
 - štětec + kanystr s vodou pro očištění nářadí
 
 **Postup:**

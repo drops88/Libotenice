@@ -1,6 +1,6 @@
-Beton jsem míchal vždy do dvou černých kýblů. Je to lepší než míchat všechno naráz v jednom kýblu. Míchání je méně pracné, a taky to nelítá ven. Když se to na konci slije dohromady, je toho tak akorát na jeden kýbl plný po okraj. Suroviny jsem odměřoval pomocí dvou malých kýblů od Ditmelu 7kg. Jeden je na cement, druhý na štěrk a písek.
+Beton jsem míchal vždy do dvou černých kýblů. Je to lepší než míchat všechno naráz v jednom kýblu. Míchání je méně pracné, a taky to nelítá ven. Když se to na konci slije dohromady, je toho tak akorát na jeden kýbl plný po okraj. Sypké hmoty jsem odměřoval pomocí dvou malých kýblů od Ditmelu 7kg. Jeden je na cement, druhý na štěrk a písek. Do vylitého betonu jsem průběžné doplňoval kameny a zbytky tvarovek, což vede ke značné úspoře materiálu. Pořadí přidávání složek vychází z tohoto principu: začít s těmi co jsou suché a málo tekuté, potom postupně přidávat ty víc tekuté, čili "písek + cement -> štěrk -> voda"
 
-**Suroviny a nářadí:**
+**Materiál a nářadí:**
 - Cement, písek, štěrk 4/8,
 - voda z Labe, zimní přísada, superplastifikátor
 - velká zednická lžíce

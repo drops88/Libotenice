@@ -3,12 +3,16 @@ Beton jsem míchal vždy do dvou černých kýblů. Je to lepší než míchat v
 **Materiál a nářadí:**
 - Cement, písek, štěrk 4/8,
 - voda z Labe, zimní přísada, superplastifikátor
+- roxory 10mm
 - velká zednická lžíce
 - nůž na proříznutí pytle s cementem
-- kanystr s vodou
+- vrtačka + míchadlo
 - odměrka na vodu a přísady
 - dva černé kýble
 - dva malé kyblíky od Ditmelu 7kg
+- ideálně paleta pro uložení cementu
+- plachta pro zakrytí cementu
+- štětec + kanystr s vodou pro očištění nářadí
 
 **Postup:**
 - Naberu 1 kyblík písku a rozdělím na půlky do černých kýblů.

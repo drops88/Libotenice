@@ -16,7 +16,7 @@ Beton jsem míchal vždy do dvou černých kýblů. Je to lepší než míchat v
 **Postup:**
 - Naberu 1 kyblík písku a rozdělím na půlky do černých kýblů.
 - Druhý kyblík naplním z poloviny cementem a rozdělím k písku (půl kyblíku = cca 7 velkých lžic)
-- Velkou lžicí promíchám cement s pískem
+- Promíchám cement s pískem, dle barvy můžu doplnit cement
 - Do každého kýble přidám 1 kyblík štěrku
 - Velkou lžicí promíchám vše dohromady, poté projedu míchadlem
 - Do každého kýble přidám asi tak 1,5 deci vody s přísadami

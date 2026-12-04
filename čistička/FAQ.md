@@ -27,3 +27,4 @@ Postup:
 3. Na zakrytí a odtok vody z IBC kontejneru
 • Lehká krycí deska nebo plachta: Na přikrytí vyříznutého otvoru IBC kontejneru proti dešti a mouchám.
 • Krátká hadice nebo koleno na spodní ventil IBC: Pokud budete chtít vyteklou vodu hned pouštět zpět do čističky (nebo ji pak jen otevřením ventilu vypustíte do kbelíku/hadice).
+---

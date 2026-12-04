@@ -8,7 +8,7 @@ Co s tím udělat hned teď, dokud je čas:
 - Zastavit přísun tuků přímo u zdroje v kuchyni: Nevylévat olej z pánví, výpeky ani mastné vývary do dřezu. Mastné pánve, hrnce a talíře před vložením do myčky vždy nejprve vytřít papírovou utěrkou do koše.
 - Nasadit enzymy na tuky: Do dřezu a nátoku nasadit cílené enzymatické přípravky na rozklad tuků, které pomůžou odbourat zbytky tuku v systému.
 Jakmile přestanete do myčky posílat neotřené mastné nádobí a důkladně vyčistíte tukovou krustu i zasažený kal, pěna z aktivace zmizí a vyhnete se kompletnímu vyvážení celé ČOV.
-
+---
 Odkalení čističky AT6 pro jednu osobu
 Můžete koupit odkalovaci nádrž, kde se oddělí čistá voda z kalu a jde zpět do čističky a kal tam vyschne a můžete ho dát na kompost a jelikož by někdo mohl nepochopit píši sem více podrobnosti.
 nemyslím klasický podzemní kalojem (akumulační jímku), ale odvodňovací box s geotextilním vakem.

@@ -8,3 +8,22 @@ Co s tím udělat hned teď, dokud je čas:
 - Zastavit přísun tuků přímo u zdroje v kuchyni: Nevylévat olej z pánví, výpeky ani mastné vývary do dřezu. Mastné pánve, hrnce a talíře před vložením do myčky vždy nejprve vytřít papírovou utěrkou do koše.
 - Nasadit enzymy na tuky: Do dřezu a nátoku nasadit cílené enzymatické přípravky na rozklad tuků, které pomůžou odbourat zbytky tuku v systému.
 Jakmile přestanete do myčky posílat neotřené mastné nádobí a důkladně vyčistíte tukovou krustu i zasažený kal, pěna z aktivace zmizí a vyhnete se kompletnímu vyvážení celé ČOV.
+
+Odkalení čističky AT6 pro jednu osobu
+Můžete koupit odkalovaci nádrž, kde se oddělí čistá voda z kalu a jde zpět do čističky a kal tam vyschne a můžete ho dát na kompost a jelikož by někdo mohl nepochopit píši sem více podrobnosti.
+nemyslím klasický podzemní kalojem (akumulační jímku), ale odvodňovací box s geotextilním vakem.
+Funguje to tak, že ve venkovní nádobě (např. upraveném IBC kontejneru) visí propustný filtrační vak. Když do něj přečerpám kal, voda přes tkaninu během pár hodin odteče zpět do čističky a ve vaku zůstane jen hustý, odvodněný koláč, který nezahnívá a dá se vysypat na kompost.
+Využití odvodněného kalu na vlastní kompost je např. přímo povolené v hydrogeologickém posudku a projektové dokumentaci např. DČOV (AT6). Ja jsem v domě sama, takže kalu je minimum (drží se mi stabilně kolem 200–250 ml/l už přes rok) a při takto malém množství je pro mě odvodňovací vak mnohem praktičtější než volat fekální vůz.
+Postup:
+1. Do čističky (na vyčerpání kalu)
+• Malé ponorné čerpadlo na znečištěnou vodu: Příkon kolem 250–400 W, váha do 4 kg (díky šířce komory 0,5 m se vejde i běžný typ s plovákem).
+• Lehká zahradní nebo spirálová hadice: Průměr 1 col (25 mm), délka podle vzdálenosti od čističky k IBC kontejneru (ideálně 5–10 m, aby nebyla zbytečně těžká) + hadicová spona na utažení k čerpadlu.
+• Pevnější provázek nebo lanko (cca 3 m): Přivážete ho za madlo čerpadla pro bezpečné spouštění a vytahování z nádrže (nikdy netahejte za přívodní kabel).
+2. Na odvodnění kalu (do 600l IBC kontejneru)
+• Jutový odvodňovací pytel (ASIO): Kompostovatelný filtrační vak (stačí 2–3 kusy do zásoby, stojí kolem 100 Kč/ks).
+• Perforovaná plastová přepravka: Běžná přepravka na ovoce/zeleninu s děrovaným dnem a boky, která unese váhu mokrého pytle.
+• 4 kusy silnějšího drátu, řetízku nebo popruhu: Na pevné zavěšení přepravky k horním trubkám kovové klece IBC kontejneru (aby visela ve vzduchu nad odteklou vodou).
+• Kus pevného provázku: Na zavázání naplněného jutového pytle, až z něj okape voda a ponesete ho na kompost.
+3. Na zakrytí a odtok vody z IBC kontejneru
+• Lehká krycí deska nebo plachta: Na přikrytí vyříznutého otvoru IBC kontejneru proti dešti a mouchám.
+• Krátká hadice nebo koleno na spodní ventil IBC: Pokud budete chtít vyteklou vodu hned pouštět zpět do čističky (nebo ji pak jen otevřením ventilu vypustíte do kbelíku/hadice).

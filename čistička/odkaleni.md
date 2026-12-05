@@ -10,4 +10,9 @@ Pozor především na tuky a SAVO! Zde je potřeba umravnit naše sterilitu milu
 
 Pokud bude chtít někdo ČOV nasadit, je nutné z nejbližší a dobře fungující obecní/městské ČOV přivést z AKTIVACE aktivní kal a to v množství 250 l pro ČOV o velikosti 4EO a 500 l pro 8 EO. Nedoporučuji brát vylisovaný kal z pásového lisu. Blbě to funguje a nemusí to nasadit. Připomínám provozovatelům kontrolovat chod ČOV buď odběrem vzorků autorizovanou laboratoří nebo pokud má někdo ČOV povolenou podle § 15a vodního zákona, 1 x za 2 roky provádět revizi.
 
-Odkaz zde: https://www.youtube.com/watch?v=J7LN9xzUsOk&t=12s
+Odkazy:
+
+https://www.youtube.com/watch?v=J7LN9xzUsOk&t=12s
+
+https://www.youtube.com/watch?v=RwbK0H4p3o8
+

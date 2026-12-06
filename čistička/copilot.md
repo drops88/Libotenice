@@ -1,3 +1,4 @@
+# Porovnání SBR vs FVL
 
 Kritérium	SBR	VFL/USBF
 - Složitost principu	✅ nižší	⚠️ vyšší
@@ -8,8 +9,6 @@ Kritérium	SBR	VFL/USBF
 - Viditelnost poruch	✅ vyšší	⚠️ spíše nižší
 
 ---
-
-### Porovnání SBR vs FVL
 
 ## 1. Složitost zařízení a procesů
 
@@ -63,7 +62,7 @@ Nevýhody:
 - více dějů probíhá současně,
 - obtížnější mentální model.
 
-3. Četnost provozní údržby
+## 3. Četnost provozní údržby
 
 srovnatelné
 
@@ -79,7 +78,7 @@ VFL/USBF
 
 ---
 
-4. Jednoduchost údržby
+## 4. Jednoduchost údržby
 
 SBR
 
@@ -91,7 +90,7 @@ VFL
 
 ---
 
-5 Viditelnost poruchy (Jak rychle si běžný uživatel všimne, že je něco špatně?)
+## 5 Viditelnost poruchy (Jak rychle si běžný uživatel všimne, že je něco špatně?)
 
 SBR
 

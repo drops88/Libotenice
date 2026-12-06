@@ -1,0 +1,5 @@
+- co se stane při týdenním výpadku proudu,
+- co se stane při měsíční dovolené,
+- co se stane při příjezdu deseti hostů na víkend,
+- co se stane při -20 °C,
+- co se stane po deseti letech provozu.

@@ -1,12 +1,11 @@
 
 Kritérium	SBR	VFL/USBF
-Složitost principu	✅ nižší	⚠️ vyšší
-Složitost diagnostiky	✅ nižší	⚠️ vyšší
-Četnost údržby	≈	≈
-Jednoduchost údržby	✅ vyšší	⚠️ nižší
-Odolnost vůči nárazovým přítokům	≈ až dobrá	✅ velmi dobrá
-Srozumitelnost pro běžného uživatele	✅ vyšší	⚠️ nižší
-Viditelnost poruch	✅ vyšší	⚠️ spíše nižší
+- Složitost principu	✅ nižší	⚠️ vyšší
+- Složitost diagnostiky	✅ nižší	⚠️ vyšší
+- Četnost údržby	≈	≈
+- Jednoduchost údržby	✅ vyšší	⚠️ nižší
+- Srozumitelnost pro běžného uživatele	✅ vyšší	⚠️ nižší
+- Viditelnost poruch	✅ vyšší	⚠️ spíše nižší
 
 ---
 
@@ -90,5 +89,18 @@ VFL
 
 Část systému je skryta v hydraulických vztazích mezi jednotlivými částmi. Někdy nemusí být na první pohled zřejmé proč je výsledek špatný.
 
+---
 
+5 Viditelnost poruchy (Jak rychle si běžný uživatel všimne, že je něco špatně?)
+
+SBR
+
+Porucha bývá často relativně dobře viditelná:
+- špatná sedimentace,
+- kal na odtoku,
+- neprobíhá některá fáze.
+
+VFL
+
+Některé poruchy mohou být více "plíživé". Výsledek na odtoku se může zhoršovat postupně. To není výhoda ani nevýhoda. Jen jiný charakter poruch.
 

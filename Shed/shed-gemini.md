@@ -1,3 +1,5 @@
+Datum: 11. 12. 2026
+
 # Obsah:
 
 [Kapitola 1: Priority, popis staveniště a úpravy zdí](#kapitola-1-priority-popis-staveni%C5%A1t%C4%9B-a-%C3%BApravy-zd%C3%AD)
